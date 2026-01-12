@@ -6,11 +6,22 @@
 
 ### 2.1) About the docs/01_research/ directory :
 
-#### --
+#### -- benchmark.md
+Analysis of similar or related solutions and identification of differentiating points.
+
+#### -- interviews.md
+Notes from discussions with classmates (minimum 3 structured interviews).
+Content must highlight needs, frustrations, habits or expectations.
+
+#### -- problem_statement.md
+A concise formulation of the problem our product addresses.
+
+#### -- objectives_constraints.md
+List of measurable objectives, assumptions, risks and constraints.
 
 ### 2.2) About the docs/02_personas/ directory :
 
-#### --
+#### --persona_1.md
 
 ### 2.3) About the docs/03_user_journey directory :
 
