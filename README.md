@@ -1,8 +1,16 @@
 ## 1) Project Overwiew:
 
-#### --
+Here is a completed Project Overview, structured clearly and written in a professional, academic/product-design tone. You can adapt the level of detail if this is for a brief, report, or presentation.
 
+Project Overview
 
+Social platforms are evolving rapidly as users increasingly seek more focused, meaningful, and intentional online interactions. In response, smaller and more targeted communities are emerging, often challenging established platforms by offering simpler experiences, stronger privacy guarantees, or more engaging social dynamics. These alternatives highlight the limitations of large-scale social networks when it comes to addressing specific user needs.
+
+Within this context, our team has been commissioned to imagine, design, and develop a new social web application. Rather than attempting to compete directly with major social media platforms, the goal of this project is to explore how a thoughtfully designed product can respond to a clearly identified user problem while operating within a constrained development scope.
+
+The team will operate as a multidisciplinary product team, following a professional product design methodology. This includes researching and analysing user needs, defining a coherent product concept, designing the user experience, building interactive prototypes, testing solutions with peers, and iterating based on feedback. The project will culminate in the delivery of a minimal web-based MVP (Minimum Viable Product) that demonstrates the core value proposition of the concept.
+
+The primary purpose of this project is not to deliver a fully featured or production-ready application, but to showcase a rigorous and realistic product design process supported by a functional prototype. Emphasis is placed on clarity of problem definition, coherence of the proposed solution, quality of the user experience, and the team’s ability to translate design intentions into a working digital artefact.
 
 ## 2) Summary of the markdown files inside this project:
 
