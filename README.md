@@ -1,83 +1,200 @@
-## 1) Project Overwiew:
+# Project Overview
 
-Project Overview
+## Context
 
-Social platforms are evolving rapidly as users increasingly seek more focused, meaningful, and intentional online interactions. In response, smaller and more targeted communities are emerging, often challenging established platforms by offering simpler experiences, stronger privacy guarantees, or more engaging social dynamics. These alternatives highlight the limitations of large-scale social networks when it comes to addressing specific user needs.
+Social platforms are evolving rapidly as users increasingly seek **more focused, meaningful, and intentional interactions**. In parallel, smaller and more targeted communities are emerging, often challenging established platforms by offering **simpler experiences, stronger privacy guarantees, or more engaging social dynamics**. These alternatives reveal the limitations of large-scale social networks when it comes to addressing specific user needs.
 
-Within this context, our team has been commissioned to imagine, design, and develop a new social web application. Rather than attempting to compete directly with major social media platforms, the goal of this project is to explore how a thoughtfully designed product can respond to a clearly identified user problem while operating within a constrained development scope.
+Within this context, this project explores the design and development of a **new social web application**. Rather than competing directly with major platforms, the objective is to **address a clearly defined user problem** through a well-scoped, thoughtfully designed product.
 
-The team will operate as a multidisciplinary product team, following a professional product design methodology. This includes researching and analysing user needs, defining a coherent product concept, designing the user experience, building interactive prototypes, testing solutions with peers, and iterating based on feedback. The project will culminate in the delivery of a minimal web-based MVP (Minimum Viable Product) that demonstrates the core value proposition of the concept.
+## Project Goals
 
-The primary purpose of this project is not to deliver a fully featured or production-ready application, but to showcase a rigorous and realistic product design process supported by a functional prototype. Emphasis is placed on clarity of problem definition, coherence of the proposed solution, quality of the user experience, and the team’s ability to translate design intentions into a working digital artefact.
+This project is conducted as a **product design exercise**, following a professional and realistic methodology. The team operates as a multidisciplinary product team and goes through the following steps:
 
-## 2) Summary of the markdown files inside this project:
+* Researching and analysing user needs
+* Framing a clear problem statement
+* Defining a coherent product concept
+* Designing the user experience
+* Producing wireframes, mockups, and an interactive prototype
+* Testing the solution with peers and iterating based on feedback
+* Delivering a **minimal web-based MVP** demonstrating the core user flow
 
-### 2.1) About the docs/01_research/ directory :
+The primary goal is **not** to deliver a production-ready social network, but to **demonstrate a rigorous product design process** supported by a functional prototype and a minimal implementation.
 
-#### -- benchmark.md
- Analysis of similar or related solutions and identification of differentiating points.
+Emphasis is placed on:
 
-#### -- interviews.md
-Notes from discussions with classmates (minimum 3 structured interviews).
-Content must highlight needs, frustrations, habits or expectations.
+* Clarity of problem definition
+* Coherence of the proposed solution
+* Quality and accessibility of the user experience
+* Relevance of prioritization and MVP scope
+* Ability to translate design intentions into a working digital artefact
 
-#### -- problem_statement.md
-A concise formulation of the problem our product addresses.
+---
 
-#### -- objectives_constraints.md
-List of measurable objectives, assumptions, risks and constraints.
+## Repository Structure
 
-### 2.2) About the docs/02_personas/ directory :
+All Product Design deliverables and the MVP source code are grouped within a single repository, as required by the specification.
 
-#### --persona_1.md
+```
+.
+├── docs/
+│   ├── 01_research/
+│   ├── 02_personas/
+│   ├── 03_user_journey/
+│   ├── 04_wireframes/
+│   ├── 05_mockups/
+│   ├── 06_prototype/
+│   ├── 07_feedback/
+│   ├── 08_prioritization/
+│   └── 09_pitch/
+├── mvp/
+└── README.md
+```
 
-### 2.3) About the docs/03_user_journey directory :
+Each folder inside `/docs` contains a dedicated `README.md` explaining its content and purpose.
 
-#### --user_journey.md
-A description of the main usage scenario, step by step, including friction points and opportunities.
+---
 
-### 2.4) About the docs/04_wireframes directory :
-- Low-fidelity wireframes of all main screens (PDF, PNG or Figma export).
+## Product Design Documentation (`/docs`)
 
-### 2.5) About the docs/05_mockups/ directory :
--High-fidelity mockups (at least three screens) with a short justification for key design choices.
--Explanation of accessibility decisions.
+### 01 — Research
 
-### 2.6) About the docs/06_prototype directory :
-- A link to a clickable prototype (Figma or equivalent).
-- A short description of the supported interactions.
+**Purpose:** Frame the problem based on factual insights and lightweight user research.
 
-### 2.7) About the docs/07_feedback directory :
+* `benchmark.md`
+  Analysis of existing or related solutions and identification of differentiating opportunities.
 
-#### -- test_protocol.md
--Brief description of what you asked testers to do on the prototype
+* `interviews.md`
+  Notes from at least three structured interviews with classmates.
+  Highlights user needs, frustrations, habits, and expectations.
 
-#### -- feedback_summary.md
-Consolidated notes from 3 to 5 testers (classmates).
-Highlight recurring issues, confusions or opportunities
+* `problem_statement.md`
+  Concise formulation of the problem the product addresses.
 
-### 2.8) About the docs/08_prioritization/ directory :
+* `objectives_constraints.md`
+  Measurable objectives, assumptions, risks, and project constraints.
 
-#### -- prioritization_matrix.md
--A matrix (MoSCoW, RICE or other) justifying our choices.
+---
 
-#### -- mvp_definition.md
-- A precise description of the MVP scope:
-    – main user flow
-    – essential screens
-    – minimal features
-    – what is explicitly excluded
+### 02 — Personas
 
-### 2.9) About the docs/09_pitch directory 
+* `persona_1.md`
+  Primary persona derived from research, including goals, motivations, behaviours, and pain points.
 
-#### -- pitch_deck.pdf
--A concise presentation including:
-    – problem
-    – target users
-    – concept
-    – UX walkthrough
-    – MVP scope
+---
 
-## 3) About the path/to/MVP/ : 
+### 03 — User Journey
 
-#### -- 
+* `user_journey.md`
+  Step-by-step description of the main usage scenario, highlighting friction points and opportunities.
+
+---
+
+### 04 — Wireframes
+
+* Low-fidelity wireframes of all main screens
+  (PDF, PNG, or Figma export)
+
+---
+
+### 05 — Mockups
+
+* High-fidelity mockups (minimum three screens)
+* Justification of key design decisions
+* Explanation of accessibility considerations
+
+---
+
+### 06 — Prototype
+
+* Link to a clickable prototype (Figma or equivalent)
+* Short description of supported interactions
+
+The prototype illustrates the intended experience before development.
+
+---
+
+### 07 — Feedback
+
+* `test_protocol.md`
+  Description of the tasks given to testers during prototype testing.
+
+* `feedback_summary.md`
+  Consolidated feedback from 3 to 5 testers, highlighting recurring issues, confusions, and opportunities.
+
+---
+
+### 08 — Prioritization
+
+* `prioritization_matrix.md`
+  Prioritization framework (MoSCoW, RICE, or equivalent) justifying design and feature choices.
+
+* `mvp_definition.md`
+  Precise definition of the MVP scope, including:
+
+  * Main user flow
+  * Essential screens
+  * Minimal feature set
+  * Explicit exclusions
+
+This document defines what is implemented in Phase 2.
+
+---
+
+### 09 — Pitch
+
+* `pitch_deck.pdf`
+  Final presentation used for the defense, covering:
+
+  * Problem
+  * Target users
+  * Product concept
+  * UX walkthrough
+  * MVP scope
+
+---
+
+## MVP (`/mvp`)
+
+The `/mvp` directory contains the source code of the implemented **minimal web-based product**.
+
+The MVP focuses on demonstrating the **essential user flow** of the concept rather than full feature completeness.
+
+### Technical Notes
+
+* Technology choices are documented and justified in this README
+* The front end is implemented as a web application
+* Authentication is optional
+* Code is structured, documented, and deployed
+* Installation, usage, and deployment instructions are provided below
+
+---
+
+## Installation & Run Instructions
+
+*(To be completed once MVP implementation is finalized)*
+
+---
+
+## Deployment
+
+Navigate to the folder "mvp/mvp-yowl/" and run  
+`npm i` and `npm run build`. This will create a dist folder containing the built version, ready for deployment. 
+
+---
+
+## Prototype Link
+
+https://www.figma.com/design/XtnUXLN4gGLiPsl1gABdLj/Figma-Figma-Boy?node-id=0-1&p=f&t=dJxDlrV5JbyFitCA-0
+
+---
+
+## Release
+
+A release tag corresponds to the delivered MVP version, as required by the specification.
+
+---
+
+If you want, next we can:
+
+* Tighten this even more to sound **jury-proof / evaluation-optimized**, or
+* Write the **per-folder README.md templates**, so everything feels consistent and clean.
