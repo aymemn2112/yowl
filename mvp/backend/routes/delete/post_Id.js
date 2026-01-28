@@ -7,7 +7,7 @@ router.delete("/:id", (req, res) => {
     const id = req.params.id;
 
     if (!id || isNaN(id)) {
-      return res.status(400).send({ msg: "ID de todo invalide." });
+      return res.status(400).send({ msg: "ID de post invalide." });
     }
 
     db.query(`DELETE FROM posts WHERE id = ?`, [id], (err, rows) => {
@@ -17,10 +17,10 @@ router.delete("/:id", (req, res) => {
       }
 
       if (rows.affectedRows === 0) {
-        return res.status(404).send({ msg: "Todo non trouvé." });
+        return res.status(404).send({ msg: "Post non trouvé." });
       }
 
-      res.status(200).send({ msg: `Todo ${id} supprimé avec succès.` });
+      res.status(200).send({ msg: `Post ${id} supprimé avec succès.` });
     });
 
   } catch (error) {
