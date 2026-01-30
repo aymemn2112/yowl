@@ -1,5 +1,5 @@
-import { BrowserRouter, Route, Routes, Navigate } from "react-router-dom";
-import "./App.css";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import ProtectedRoute from "./ProtectedRoute";
 
 import Home from "./pages/home/Home.jsx";
 import Explore from "./pages/explore/Explore.jsx";
@@ -13,20 +13,65 @@ import NavBar from "./common_components/NavBar.jsx";
 function App() {
   return (
     <BrowserRouter>
-
       <NavBar />
 
       <Routes>
-        {/* Redirect root to signup/login */}
-        <Route path="/" element={<Navigate to="/signin" replace />} />
+        {/* root → redirection vers home si connecté, sinon login */}
+        <Route
+          path="/"
+          element={
+            localStorage.getItem("authToken") ? (
+              <Navigate to="/home" replace />
+            ) : (
+              <Navigate to="/signin" replace />
+            )
+          }
+        />
 
-        <Route path="/explore" element={<Explore />} />
-        <Route path="/notifications" element={<Notifications />} />
-        <Route path="/messages" element={<Messages />} />
-        <Route path="/profile" element={<Profile />} />
+        <Route
+          path="/home"
+          element={
+            <ProtectedRoute>
+              <Home />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/explore"
+          element={
+            <ProtectedRoute>
+              <Explore />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/notifications"
+          element={
+            <ProtectedRoute>
+              <Notifications />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/messages"
+          element={
+            <ProtectedRoute>
+              <Messages />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/profile"
+          element={
+            <ProtectedRoute>
+              <Profile />
+            </ProtectedRoute>
+          }
+        />
+
+        {/* Login */}
         <Route path="/signin" element={<Login />} />
       </Routes>
-
     </BrowserRouter>
   );
 }
